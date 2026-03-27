@@ -1,0 +1,350 @@
+    * {
+      box-sizing: border-box;
+    }
+
+    :root {
+      --canvas-width: 1372;
+      --canvas-height: 7698;
+      --canvas-scale: 1;
+    }
+
+    body {
+      margin: 0;
+      background: #000000;
+      overflow-x: hidden;
+      position: relative;
+      min-height: calc(var(--canvas-height) * 1px);
+    }
+
+    .canvas {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      width: calc(var(--canvas-width) * 1px);
+      height: calc(var(--canvas-height) * 1px);
+      margin: 0;
+      background: transparent;
+      transform-origin: top center;
+      transform: translateX(-50%) scale(var(--canvas-scale));
+      will-change: transform;
+    }
+
+    .reveal-word {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(12px) translateZ(-15px);
+      filter: blur(5px);
+      animation: cinematicReveal 1.2s cubic-bezier(0.25, 1, 0.3, 1) forwards;
+      will-change: transform, opacity, filter;
+    }
+
+    @keyframes cinematicReveal {
+      to {
+        opacity: 1;
+        transform: translateY(0) translateZ(0);
+        filter: blur(0px);
+      }
+    }
+
+    /* Force the hero background grid to span the full viewport width */
+    #hero>.shape:first-child {
+      width: 100vw !important;
+      left: 50% !important;
+      transform: translateX(-50%) !important;
+      /* Align the 137.2px grid columns perfectly with the 1372px central container */
+      background-position: calc(50% - 686px) 0 !important;
+    }
+
+    .el {
+      position: absolute;
+      display: block;
+    }
+
+    .text {
+      white-space: pre-wrap;
+      margin: 0;
+    }
+
+    .img {
+      pointer-events: none;
+    }
+
+    .shape {
+      pointer-events: none;
+    }
+
+    .shape-star {
+      clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    }
+
+    .anim-float {
+      animation: floatY 6s ease-in-out infinite;
+    }
+
+    .anim-drift {
+      animation: driftX 9s ease-in-out infinite;
+    }
+
+    .anim-twinkle {
+      animation: twinkle 3.5s ease-in-out infinite;
+    }
+
+    @keyframes floatY {
+      0% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-6px);
+      }
+
+      100% {
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes driftX {
+      0% {
+        transform: translateX(0);
+      }
+
+      50% {
+        transform: translateX(5px);
+      }
+
+      100% {
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes twinkle {
+      0% {
+        opacity: 0.65;
+        transform: scale(0.95);
+      }
+
+      50% {
+        opacity: 1;
+        transform: scale(1.04);
+      }
+
+      100% {
+        opacity: 0.65;
+        transform: scale(0.95);
+      }
+    }
+
+    /* Premium Cinematic Text Switcher */
+    .role-switcher {
+      position: relative;
+      display: inline-block;
+      height: 1.55em;
+      min-width: 400px;
+      vertical-align: top;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      color: #FFFDF2;
+    }
+
+    .role-switcher .role {
+      position: absolute;
+      left: 0;
+      top: 0;
+      opacity: 0;
+      white-space: nowrap;
+      animation: premiumTextSwitch 6s cubic-bezier(0.25, 1, 0.3, 1) infinite;
+      animation-delay: calc(var(--i) * 3s);
+      will-change: transform, opacity, filter;
+    }
+
+    .role-switcher:hover .role {
+      animation-play-state: paused;
+      text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+      transition: text-shadow 0.3s ease;
+    }
+
+    @keyframes premiumTextSwitch {
+      0% {
+        opacity: 0;
+        transform: translateY(25px);
+        filter: blur(5px);
+      }
+
+      8% {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+      }
+
+      42% {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+      }
+
+      50% {
+        opacity: 0;
+        transform: translateY(-25px);
+        filter: blur(5px);
+      }
+
+      100% {
+        opacity: 0;
+        transform: translateY(-25px);
+        filter: blur(5px);
+      }
+    }
+
+    @keyframes spin-cv {
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    img[src*="node_90_"] {
+      border-radius: 50% !important;
+      outline: 2px solid #FFFFFF !important;
+      outline-offset: 15px !important;
+    }
+
+    .shape-rect {
+      background: transparent !important;
+      border: none !important;
+      border-radius: 90px !important;
+      backdrop-filter: blur(40px) !important;
+    }
+
+    .shape-rect::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 90px;
+      padding: 2px;
+      background: linear-gradient(137deg, rgba(255, 255, 255, 0.5) 9%, rgba(227, 128, 244, 0.5) 37%, rgba(235, 116, 255, 0.3) 60%, rgba(197, 86, 216, 1) 90%);
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    @media (max-width: 768px) {
+      .role-switcher {
+        min-width: 265px;
+      }
+    }
+
+    .hire-me-btn {
+      position: absolute;
+      left: 1171px;
+      top: 36px;
+      padding: 12px 32px;
+      color: #fff;
+      background: transparent;
+
+      border: 1px solid transparent;
+      border-radius: 50px;
+
+      background:
+        linear-gradient(#000, #000) padding-box,
+        linear-gradient(to bottom,
+          rgba(255, 255, 255, 0.8),
+          rgba(255, 255, 255, 0.8),
+          rgba(255, 255, 255, 0.8),
+          rgba(255, 255, 255, 0.2),
+          rgba(0, 0, 0, 0.8)) border-box;
+      cursor: pointer;
+    }
+
+    /* ========================================== */
+    /* LOADING SCREEN STYLES                      */
+    /* ========================================== */
+    #loading-screen {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: #050505;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Inter', sans-serif;
+      z-index: 9999;
+      overflow: hidden;
+      transition: opacity 1s ease, visibility 1s ease;
+    }
+
+    #loading-screen.fade-out {
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    #loading-screen .grid-overlay {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: space-around;
+      opacity: 0.1;
+      pointer-events: none;
+    }
+
+    #loading-screen .line { width: 1px; height: 100%; background: #fff; }
+
+    #loading-screen .loading-container {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 10;
+    }
+
+    #loading-screen .row {
+      display: flex;
+      justify-content: center;
+      height: clamp(56px, 14vw, 110px);
+      overflow: hidden;
+      font-size: clamp(44px, 11vw, 100px);
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    #loading-screen .column {
+      display: flex;
+      flex-direction: column;
+      transition: transform 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    #loading-screen .cell {
+      height: clamp(56px, 14vw, 110px);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 0 clamp(2px, 1vw, 5px);
+    }
+
+    #loading-screen .footer {
+      margin-top: clamp(24px, 6vw, 40px);
+    }
+
+    #loading-screen #btn {
+      font-size: clamp(11px, 2.8vw, 14px);
+      letter-spacing: clamp(1.5px, 0.8vw, 3px);
+      cursor: pointer;
+      font-weight: 400;
+      transition: opacity 0.5s ease;
+    }
+
+    #loading-screen #role {
+      margin-top: clamp(24px, 8vw, 50px);
+      font-size: clamp(14px, 4vw, 24px);
+      letter-spacing: clamp(4px, 2.3vw, 12px);
+      opacity: 0;
+      transition: opacity 2s;
+    }
+
+    #loading-screen.active #role {
+      opacity: 1;
+    }

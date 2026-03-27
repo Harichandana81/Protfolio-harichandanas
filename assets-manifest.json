@@ -1,0 +1,231 @@
+{
+  "fileKey": "UpjQHcBLZhN0bLw4muI4wq",
+  "nodes": [
+    {
+      "nodeId": "18:1347",
+      "fileName": "node_18_1347.svg"
+    },
+    {
+      "nodeId": "53:477",
+      "imageRef": "8727a31180238bdc67f89c6c49c12d6e21fc6c9f",
+      "fileName": "node_53_477.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "53:479",
+      "fileName": "node_53_479.svg"
+    },
+    {
+      "nodeId": "53:475",
+      "imageRef": "d71b0b8802cdecac5acf2e31d19e4368d04842ba",
+      "fileName": "node_53_475.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "53:474",
+      "imageRef": "3fabe18034ac3a5275db72ce1605e9588ba9ec99",
+      "fileName": "node_53_474.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "90:57",
+      "imageRef": "404d477531b5b0777fde9bf0dff79eff535589ed",
+      "fileName": "node_90_57.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "90:60",
+      "imageRef": "213c0fd11ba80ea7c987aea880432107a617fff4",
+      "fileName": "node_90_60.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "90:59",
+      "imageRef": "98b6794ed5b43615dbee4718172db9aef5de4324",
+      "fileName": "node_90_59.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "90:58",
+      "imageRef": "1a46b45094c03ef71902dae56108ea6bb4c5482a",
+      "fileName": "node_90_58.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "90:66",
+      "imageRef": "49187a31eca8733bdb3047d94cdd8351eb41c97d",
+      "fileName": "node_90_66.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "90:61",
+      "imageRef": "544a57ddc23077704923b38242f53055b27acb61",
+      "fileName": "node_90_61.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "90:65",
+      "imageRef": "45656a2e5fead1569f4d6bc0ad1a12e5836c3d70",
+      "fileName": "node_90_65.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "90:63",
+      "imageRef": "ef8ce84be10950a2bce9b6c4d267a81d30c4ff8c",
+      "fileName": "node_90_63.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "90:62",
+      "imageRef": "33d4db1247628bbe88559cd9ebc33c53b8c02095",
+      "fileName": "node_90_62.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "90:64",
+      "imageRef": "8ead8a83c16fc2356e2d448ca184ef24a00a14f1",
+      "fileName": "node_90_64.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "73:84",
+      "fileName": "node_73_84.svg"
+    },
+    {
+      "nodeId": "78:171",
+      "fileName": "node_78_171.svg"
+    },
+    {
+      "nodeId": "78:182",
+      "fileName": "node_78_182.svg"
+    },
+    {
+      "nodeId": "78:197",
+      "fileName": "node_78_197.svg"
+    },
+    {
+      "nodeId": "78:187",
+      "fileName": "node_78_187.svg"
+    },
+    {
+      "nodeId": "78:174",
+      "fileName": "node_78_174.svg"
+    },
+    {
+      "nodeId": "78:170",
+      "fileName": "node_78_170.svg"
+    },
+    {
+      "nodeId": "78:192",
+      "fileName": "node_78_192.svg"
+    },
+    {
+      "nodeId": "78:199",
+      "fileName": "node_78_199.svg"
+    },
+    {
+      "nodeId": "78:202",
+      "fileName": "node_78_202.svg"
+    },
+    {
+      "nodeId": "78:228",
+      "fileName": "node_78_228.svg"
+    },
+    {
+      "nodeId": "78:222",
+      "fileName": "node_78_222.svg"
+    },
+    {
+      "nodeId": "78:229",
+      "fileName": "node_78_229.svg"
+    },
+    {
+      "nodeId": "261:74",
+      "imageRef": "09419ed1d0f4bfc9f157366976a33199811dad30",
+      "fileName": "node_261_74.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "182:55",
+      "imageRef": "6054de3c8942f04b44242739c2e1de8d32b6b291",
+      "fileName": "node_182_55.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "261:63",
+      "imageRef": "6150f80c6bdfb3bf8a6a4d7284fefdf20b97140f",
+      "fileName": "node_261_63.png",
+      "needsCropping": true,
+      "requiresImageDimensions": false,
+      "cropTransform": [
+        [
+          0.649345338344574,
+          0,
+          0.22688215970993042
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "filenameSuffix": "a75757"
+    },
+    {
+      "nodeId": "276:64",
+      "imageRef": "6d2a2fc3cba38128aa90bba9e5b71eb2b122fc7f",
+      "fileName": "node_276_64.png",
+      "needsCropping": false,
+      "requiresImageDimensions": false
+    },
+    {
+      "nodeId": "284:67",
+      "fileName": "node_284_67.svg"
+    },
+    {
+      "nodeId": "284:68",
+      "fileName": "node_284_68.svg"
+    },
+    {
+      "nodeId": "284:39",
+      "fileName": "node_284_39.svg"
+    },
+    {
+      "nodeId": "284:40",
+      "fileName": "node_284_40.svg"
+    },
+    {
+      "nodeId": "284:41",
+      "fileName": "node_284_41.svg"
+    },
+    {
+      "nodeId": "284:42",
+      "fileName": "node_284_42.svg"
+    },
+    {
+      "nodeId": "284:44",
+      "fileName": "node_284_44.svg"
+    },
+    {
+      "nodeId": "284:45",
+      "fileName": "node_284_45.svg"
+    }
+  ],
+  "localPath": "assets/figma",
+  "pngScale": 2
+}
